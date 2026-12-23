@@ -110,6 +110,8 @@ class ExpertSystem:
             self._rule_r12_dynamic_rerouting,
         ]
 
+        # Forward-chaining loop: keep firing rules until no new rules fire in a pass.
+
         fired_rules: List[str] = []
         fired_set = set()
         advice_lines: List[str] = []
